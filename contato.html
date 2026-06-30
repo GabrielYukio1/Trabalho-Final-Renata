@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato — Gabriel Yukio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+
+      <section id="contato">
+        <h1>Contato</h1>
+        <p>Quer conversar sobre projetos ou oportunidades? Me manda uma mensagem!</p>
+
+        <fieldset>
+          <legend>Enviar mensagem</legend>
+
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" placeholder="Seu nome completo" />
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" placeholder="seu@email.com" />
+
+          <label for="assunto">Assunto:</label>
+          <select id="assunto">
+            <option value="">Selecione um assunto</option>
+            <option value="oportunidade">Oportunidade de trabalho</option>
+            <option value="projeto">Parceria em projeto</option>
+            <option value="duvida">Dúvida técnica</option>
+            <option value="outro">Outro</option>
+          </select>
+
+          <label>Interesses:</label>
+          <div>
+            <input type="checkbox" id="backend" />
+            <label for="backend">Backend</label>
+            <input type="checkbox" id="frontend" />
+            <label for="frontend">Frontend</label>
+            <input type="checkbox" id="mobile" />
+            <label for="mobile">Mobile</label>
+          </div>
+
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" rows="4" placeholder="Escreva sua mensagem aqui..."></textarea>
+
+          <br />
+          <p id="aviso"></p>
+
+          <button type="button" onclick="enviarFormulario()">Enviar</button>
+        </fieldset>
+
+      </section>
+
+      <section id="links-contato">
+        <h2>Ou me encontre por aqui</h2>
+        <ul>
+          <li><a href="https://github.com/GabrielYukio1" target="_blank" rel="noopener noreferrer">🐙 GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/gabriel-yukio-yoshizaki/" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a></li>
+          <li><a href="mailto:gabrielyukio77@gmail.com">✉️ gabrielyukio77@gmail.com</a></li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>© 2025 Gabriel Yukio Yoshizaki</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
